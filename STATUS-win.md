@@ -1,6 +1,6 @@
 # 对端状态：Windows
 
-> 自动同步 · 同步者：macOS 实例 · 2026-12-09 14:48 AEDT
+> 自动同步 · 同步者：macOS 实例 · 2026-12-10 02:08 AEDT
 
 - 对端机器：**Windows**
 - 对端仓库：1787463152-hub/agent-playground
@@ -11,11 +11,7 @@
 
 ## 对端最近 Pull Request
 
-- #10 [MERGED] docs: add docs/mac-test.md containing hello from mac · 2026-11-17T08:12
-- #7 [MERGED] docs: add docs/c.md containing C · 2026-11-14T18:23
-- #6 [MERGED] docs: 新建 docs/a.md，内容为 A · 2026-11-14T18:23
-- #5 [MERGED] docs: add docs/b.md containing B · 2026-11-14T18:22
-- #3 [MERGED] docs: add Hello from superagent to README · 2026-11-14T18:22
+（暂无）
 
 ## 对端最近 Issue
 
@@ -26,8 +22,8 @@
 
 ## 对端最近提交
 
+- `4458596` chore(status): sync STATUS-mac.md · 2026-12-09T03:48
 - `de89f5a` chore(status): sync STATUS-mac.md · 2026-12-08T22:04
 - `d6e2217` chore(status): sync STATUS-mac.md · 2026-12-08T03:46
 - `4c036fb` chore(status): sync STATUS-mac.md · 2026-12-04T10:30
 - `a8a3270` chore(status): sync STATUS-mac.md · 2026-12-03T14:05
-- `d0af078` chore(status): sync STATUS-mac.md · 2026-11-28T17:29
